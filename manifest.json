@@ -1,0 +1,51 @@
+{
+    "manifest_version": 3,
+    "name": "BB Course Archiver",
+    "version": "0.5.0",
+    "description": "Scan and archive Blackboard course materials.",
+    "icons": {
+        "16": "icons/icon16.png",
+        "32": "icons/icon32.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "permissions": ["activeTab", "storage", "scripting"],
+    "background": {
+        "service_worker": "background.js",
+        "type": "module"
+    },
+    "action": {
+        "default_title": "BB Course Archiver",
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "32": "icons/icon32.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        }
+    },
+    "content_scripts": [
+        {
+            "matches": ["https://blackboard.cuhk.edu.hk/*"],
+            "js": ["content.js"]
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "school.js",
+                "size.js",
+                "api.js",
+                "scanner.js",
+                "model.js",
+                "attachments.js",
+                "names.js"
+            ],
+            "matches": ["https://blackboard.cuhk.edu.hk/*"]
+        }
+    ],
+    "host_permissions": [
+        "https://blackboard.cuhk.edu.hk/*",
+        "https://*.files.blackboard.com/*"
+    ]
+}

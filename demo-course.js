@@ -1,0 +1,197 @@
+export const DEMO_SNAPSHOT = {
+    snapshotVersion: 4,
+    generatedAt: "2026-09-12T12:00:00.000Z",
+    generator: { name: "BB Course Archiver", version: "0.5.0" },
+    course: {
+        courseId: "_demo_csci3100",
+        title: "Content | 2026R1 CSCI3100 - Software Engineering (1234-ULTRA)",
+        url: "https://blackboard.cuhk.edu.hk/ultra/courses/_demo_csci3100/outline",
+    },
+    warnings: [],
+    tree: [
+        {
+            id: "file-syllabus",
+            parentId: "ROOT",
+            kind: "file",
+            title: "Syllabus",
+            modified: 1700000000000,
+            position: 0,
+            path: [],
+            file: {
+                key: "xid-1_1",
+                xid: "xid-1_1",
+                fileName: "syllabus.pdf",
+                mimeType: "application/pdf",
+                size: 12000,
+                url: "/bbcswebdav/xid-1_1",
+                urlKey: "/bbcswebdav/xid-1_1",
+            },
+            children: [],
+        },
+        {
+            id: "folder-week1",
+            parentId: "ROOT",
+            kind: "folder",
+            title: "Week 1",
+            modified: 1710000000000,
+            position: 1,
+            path: [],
+            children: [
+                {
+                    id: "file-lecture1",
+                    parentId: "folder-week1",
+                    kind: "file",
+                    title: "Lecture 1",
+                    modified: 1710001000000,
+                    position: 0,
+                    path: [],
+                    file: {
+                        key: "xid-100_1",
+                        xid: "xid-100_1",
+                        fileName: "Lecture 1.pdf",
+                        mimeType: "application/pdf",
+                        size: 240000,
+                        url: "/bbcswebdav/xid-100_1",
+                        urlKey: "/bbcswebdav/xid-100_1",
+                    },
+                    children: [],
+                },
+                {
+                    id: "doc-notes",
+                    parentId: "folder-week1",
+                    kind: "document",
+                    title: "Course Notes",
+                    modified: 1710002000000,
+                    position: 1,
+                    path: [],
+                    attachments: [
+                        {
+                            key: "xid-201_1",
+                            xid: "xid-201_1",
+                            fileName: "slides.pdf",
+                            mimeType: "application/pdf",
+                            size: null,
+                            url: "/bbcswebdav/xid-201_1",
+                            urlKey: "/bbcswebdav/xid-201_1",
+                        },
+                        {
+                            key: "xid-202_1",
+                            xid: "xid-202_1",
+                            fileName: "worksheet.docx",
+                            mimeType:
+                                "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+                            size: null,
+                            url: "/bbcswebdav/xid-202_1",
+                            urlKey: "/bbcswebdav/xid-202_1",
+                        },
+                    ],
+                    attachmentScan: { status: "succeeded", error: "" },
+                    children: [],
+                },
+            ],
+        },
+        {
+            id: "folder-week2",
+            parentId: "ROOT",
+            kind: "folder",
+            title: "Week 2",
+            modified: 1711000000000,
+            position: 2,
+            path: [],
+            children: [
+                {
+                    id: "file-lab",
+                    parentId: "folder-week2",
+                    kind: "file",
+                    title: "Lab Sheet",
+                    modified: 1710500000000,
+                    position: 0,
+                    path: [],
+                    file: {
+                        key: "xid-300_1",
+                        xid: "xid-300_1",
+                        fileName: "lab.pdf",
+                        mimeType: "application/pdf",
+                        size: 80000,
+                        url: "/bbcswebdav/xid-300_1",
+                        urlKey: "/bbcswebdav/xid-300_1",
+                    },
+                    children: [],
+                },
+                {
+                    id: "link-zoom",
+                    parentId: "folder-week2",
+                    kind: "other",
+                    title: "Zoom session",
+                    otherLabel: "External link",
+                    modified: 1711001000000,
+                    position: 1,
+                    path: [],
+                    children: [],
+                },
+            ],
+        },
+    ],
+};
+
+export const DEMO_STATE = {
+    schemaVersion: 2,
+    directoryName: "2026R1 CSCI3100 (demo_csci3100)",
+    items: {
+        "file-syllabus": {
+            kind: "file",
+            files: {
+                "xid-1_1": {
+                    path: ["syllabus.pdf"],
+                    diskName: "syllabus.pdf",
+                    urlKey: "/bbcswebdav/xid-1_1",
+                    version: 1700000000000,
+                },
+            },
+        },
+        "folder-week1": {
+            kind: "folder",
+            path: ["Week 1"],
+            version: 1710000000000,
+        },
+        "folder-week2": {
+            kind: "folder",
+            path: ["Week 2"],
+            version: 1711000000000,
+        },
+        "file-lecture1": {
+            kind: "file",
+            files: {
+                "xid-100_1": {
+                    path: ["Week 2", "Lecture 1.pdf"],
+                    diskName: "Lecture 1.pdf",
+                    urlKey: "/bbcswebdav/xid-100_1",
+                    version: 1710001000000,
+                },
+            },
+        },
+        "doc-notes": {
+            kind: "document",
+            path: ["Week 1", "Course Notes"],
+            files: {
+                "xid-201_1": {
+                    path: ["Week 1", "Course Notes", "slides.pdf"],
+                    diskName: "slides.pdf",
+                    urlKey: "/bbcswebdav/xid-201_1",
+                    version: 1710002000000,
+                },
+            },
+        },
+        "old-handout": {
+            kind: "file",
+            files: {
+                "xid-old": {
+                    path: ["Week 1", "Old Handout.pdf"],
+                    diskName: "Old Handout.pdf",
+                    urlKey: "/bbcswebdav/xid-old",
+                    version: 1690000000000,
+                },
+            },
+        },
+    },
+};

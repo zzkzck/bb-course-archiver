@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>BB Course Archiver</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="popup-page">
+        <main class="popup">
+            <header class="popup-header">
+                <span class="popup-title">BB Course Archiver</span>
+                <span id="statusBadge" class="popup-status-badge">Ready</span>
+            </header>
+            <section class="popup-body">
+                <p class="popup-hint">
+                    Open a Blackboard course outline, then scan. The workspace opens in
+                    a new tab when the scan finishes — you can close this popup.
+                </p>
+            </section>
+            <footer class="popup-footer">
+                <p id="statusText" class="popup-status-text">
+                    Ready to scan a Blackboard course.
+                </p>
+                <button id="scanButton" class="popup-scan-button" type="button">
+                    Scan Course
+                </button>
+            </footer>
+        </main>
+        <script type="module" src="popup.js"></script>
+    </body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>BB Course Archiver</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body class="archiver-page">
+        <header class="archiver-topbar">
+            <div class="archiver-topbar-inner">
+                <div>
+                    <h1>BB Course Archiver</h1>
+                    <p>Choose course content and save available files locally.</p>
+                </div>
+                <span class="archiver-topbar-label">CUHK</span>
+            </div>
+        </header>
+        <main class="archiver-main">
+            <section class="course-summary-panel">
+                <span class="section-label">CURRENT COURSE</span>
+                <h2 id="courseTitle">Loading course...</h2>
+                <p id="courseSummary">Preparing the archive workspace.</p>
+            </section>
+
+            <section class="archive-root-panel">
+                <div class="panel-heading">
+                    <div class="panel-heading-text">
+                        <span class="section-label">ARCHIVE LOCATION</span>
+                        <h3 id="archiveRootName">No folder selected</h3>
+                        <p id="archiveRootHint">
+                            Choose one parent folder for this and future course
+                            archives.
+                        </p>
+                    </div>
+                </div>
+                <div class="button-row">
+                    <button
+                        id="connectFolderButton"
+                        class="button button-primary"
+                        type="button"
+                    >
+                        Choose Folder
+                    </button>
+                    <button
+                        id="grantAccessButton"
+                        class="button button-primary"
+                        type="button"
+                        hidden
+                    >
+                        Grant Access Again
+                    </button>
+                    <button
+                        id="forgetFolderButton"
+                        class="button button-secondary"
+                        type="button"
+                        disabled
+                    >
+                        Forget Saved Folder
+                    </button>
+                </div>
+            </section>
+
+            <section id="warningPanel" class="removed-panel" hidden>
+                <span class="section-label">SCAN WARNINGS</span>
+                <h3 id="warningHeading">Scan completed with warnings</h3>
+                <p id="warningSummary"></p>
+            </section>
+
+            <section id="removedPanel" class="removed-panel" hidden>
+                <span class="section-label">NO LONGER IN COURSE</span>
+                <h3 id="removedHeading">Removed content</h3>
+                <p id="removedSummary"></p>
+            </section>
+
+            <section class="course-tree-panel">
+                <header class="course-tree-header">
+                    <div>
+                        <span class="section-label">COURSE CONTENT</span>
+                        <h3>Review archive changes</h3>
+                        <p>
+                            New, modified, and moved content is selected automatically.
+                            Documents stay as folders; attachments can be selected
+                            individually.
+                        </p>
+                    </div>
+                    <div class="button-row">
+                        <button
+                            id="selectAllButton"
+                            class="button button-secondary"
+                            type="button"
+                        >
+                            Select All Available
+                        </button>
+                        <button
+                            id="clearSelectionButton"
+                            class="button button-secondary"
+                            type="button"
+                        >
+                            Clear
+                        </button>
+                    </div>
+                </header>
+                <div
+                    id="courseTree"
+                    class="course-tree"
+                    aria-label="Course content selection"
+                ></div>
+            </section>
+
+            <section class="archive-action-panel">
+                <div>
+                    <strong id="selectionSummary">No content selected</strong>
+                    <p id="selectionHint">
+                        Select at least one available file or Blackboard document.
+                    </p>
+                </div>
+                <button
+                    id="archiveCourseButton"
+                    class="button button-primary"
+                    type="button"
+                    disabled
+                >
+                    Archive Selected Content
+                </button>
+            </section>
+
+            <section class="archiver-status" aria-live="polite">
+                <span class="status-indicator" aria-hidden="true"></span>
+                <div>
+                    <span class="status-heading">Status</span>
+                    <p id="statusText">Loading archive workspace...</p>
+                </div>
+            </section>
+
+            <section id="resultPanel" class="archive-result-panel" hidden>
+                <span class="section-label">ARCHIVE RESULT</span>
+                <h3 id="resultHeading">Archive completed</h3>
+                <p id="resultSummary"></p>
+                <p id="failedSummary"></p>
+                <details class="technical-details">
+                    <summary>Show technical details</summary>
+                    <pre id="technicalOutput"></pre>
+                </details>
+                <div class="button-row">
+                    <button id="copyDetailsButton" class="button button-secondary" type="button">
+                        Copy error details
+                    </button>
+                </div>
+            </section>
+        </main>
+        <script type="module" src="archiver.js"></script>
+    </body>
+</html>
